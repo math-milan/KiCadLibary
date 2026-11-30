@@ -1,0 +1,155 @@
+(footprint "518-95AB"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "Wakefiledthermal"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "21ee97cd-b253-4777-859d-5e4f5f6fb1f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "518-95AB"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "985c7336-1061-4e63-855e-ea1760d9fb75")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9abd5415-4f70-4d4a-9707-1c347594f763")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c82269f-305d-41ce-9978-e2b0bdb16373")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -29.275 -29.05)
+		(end 29.575 32.91)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "389bf81f-3e54-4205-8716-17170edabf6e")
+	)
+	(fp_circle
+		(center -24.13 -23.652651)
+		(end -22.54 -23.652651)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "67d0dc29-34e1-4e33-8f14-b5bb7108dba4")
+	)
+	(fp_circle
+		(center -24.13 27.147349)
+		(end -22.534647 27.147349)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "925400e6-5d5e-4cc3-a48a-ba70e619c933")
+	)
+	(fp_circle
+		(center 0 -28.732651)
+		(end 0.01 -28.732651)
+		(stroke
+			(width 0.0001)
+			(type default)
+		)
+		(fill yes)
+		(layer "Edge.Cuts")
+		(uuid "0157a67f-373d-4bde-a31a-69102d5299b2")
+	)
+	(fp_circle
+		(center 24.13 -23.652651)
+		(end 25.72 -23.652651)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "41747c2a-7749-4fb2-a4f1-fa6e1443775e")
+	)
+	(fp_circle
+		(center 24.13 27.147349)
+		(end 25.725353 27.147349)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "e102afdf-3948-41bb-981b-fc925d64da46")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e24317cb-a7da-4c06-9158-1869748e5d83")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(group ""
+		(uuid "71dfb327-6d25-43dd-ae91-3911901c91f3")
+		(members "0157a67f-373d-4bde-a31a-69102d5299b2" "41747c2a-7749-4fb2-a4f1-fa6e1443775e"
+			"67d0dc29-34e1-4e33-8f14-b5bb7108dba4" "925400e6-5d5e-4cc3-a48a-ba70e619c933"
+			"e102afdf-3948-41bb-981b-fc925d64da46"
+		)
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Heatsink.3dshapes/Wakefieldthermal_518-95AB.step"
+		(offset
+			(xyz 0 -32.2 0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

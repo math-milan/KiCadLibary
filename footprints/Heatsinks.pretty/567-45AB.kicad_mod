@@ -1,0 +1,160 @@
+(footprint "567-45AB"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b2917c36-0d3b-4838-94a7-8a225244f319")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "567-45AB"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "28b9dcfd-f991-4d26-846c-60e2766dd5cd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3ea5b825-83c7-4dbf-8d2e-e922dfef9c6b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a4d934c2-e5cc-425c-b8fe-fa6a853e60f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -28.95 -11.5)
+		(end -28.95 11.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "00e68b89-2172-4048-86a8-2f11843e6df1")
+	)
+	(fp_line
+		(start -28.95 11.5)
+		(end 28.95 11.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "bd2b0ddb-58b0-45b5-bd6e-85cf62d626ad")
+	)
+	(fp_line
+		(start 28.95 -11.5)
+		(end -28.95 -11.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fdc95dc6-330f-4d7b-8395-28d1f5c88743")
+	)
+	(fp_line
+		(start 28.95 11.5)
+		(end 28.95 -11.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b31f60c7-6a85-4cf2-9f70-a2196276c746")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3367ede2-e5ea-451b-8cec-bf81f940756b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -25.443947 -7.6)
+		(size 6.8 6.8)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask" "B.Paste")
+		(remove_unused_layers no)
+		(uuid "1d79bc97-fe14-4ae7-b07b-7509da0cb0aa")
+	)
+	(pad "2" thru_hole circle
+		(at -25.443948 7.6)
+		(size 6.8 6.8)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask" "B.Paste")
+		(remove_unused_layers no)
+		(uuid "fb5e6c5c-3769-445d-81a3-82fa207d656e")
+	)
+	(pad "3" thru_hole circle
+		(at 25.44395 7.600004)
+		(size 6.8 6.8)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask" "B.Paste")
+		(remove_unused_layers no)
+		(uuid "9b590da9-57db-4cc3-92f3-f0090c9a0408")
+	)
+	(pad "4" thru_hole circle
+		(at 25.44395 -7.599996)
+		(size 6.8 6.8)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask" "B.Paste")
+		(remove_unused_layers no)
+		(uuid "cc45cd0f-fa87-4625-9e9b-10e344211615")
+	)
+	(group ""
+		(uuid "ed81898c-9a5b-47fd-ad6b-df44b2265ba3")
+		(members "00e68b89-2172-4048-86a8-2f11843e6df1" "b31f60c7-6a85-4cf2-9f70-a2196276c746"
+			"bd2b0ddb-58b0-45b5-bd6e-85cf62d626ad" "fdc95dc6-330f-4d7b-8395-28d1f5c88743"
+		)
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Heatsink.3dshapes/Wakefieldthermal_567-45AB.step"
+		(offset
+			(xyz 0 -5 -0.8)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

@@ -1,0 +1,156 @@
+(footprint "0740"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "L"
+		(at -0.02 -12.45 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5ca6b09d-ea29-4514-bc86-1033df4fe338")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "{value}"
+		(at -0.02 -10.95 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "bf628d60-e289-472b-becf-18739fc1acfb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -0.02 0.01 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "393db6e5-8238-4508-8c7a-ac0fc1faed9c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -0.02 0.01 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "85b18e7a-97f3-45ac-811b-07b533b64c7f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.6175 -3.63)
+		(end -1.8425 -3.63)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "8d684d60-d85d-441c-b109-d0d3ee6890b1")
+	)
+	(fp_line
+		(start -3.6175 3.62)
+		(end -3.6175 -3.63)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "8f2cc36e-4ac2-4c7c-844e-73e7cefd883b")
+	)
+	(fp_line
+		(start -3.6175 3.62)
+		(end -1.8425 3.62)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e063536e-0f33-4cf1-a923-93868cf7e29d")
+	)
+	(fp_line
+		(start 3.625 -3.625)
+		(end 1.85 -3.625)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2f45aa9f-ee83-463f-b227-05b9fa17966d")
+	)
+	(fp_line
+		(start 3.625 -3.625)
+		(end 3.625 3.625)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2fcb829b-02d9-4b34-86c8-af24b7837957")
+	)
+	(fp_line
+		(start 3.625 3.625)
+		(end 1.85 3.625)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c46d82e6-e06c-41f9-bbbf-330637dc60bf")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.02 -9.45 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "eb8fe1ff-ab38-43d1-b89d-c6c4569c91f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.025 3.19)
+		(size 3.33 1.605)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "85752d10-e3c6-4d7b-aa62-35b5add6b82d")
+	)
+	(pad "2" smd roundrect
+		(at -0.03 -3.08)
+		(size 3.21 1.605)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "1389119a-dee6-4ed8-9d5e-9bc83cfecc71")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/CSAB0740_203D_20Model.stp"
+		(offset
+			(xyz 0 0 3.9)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
